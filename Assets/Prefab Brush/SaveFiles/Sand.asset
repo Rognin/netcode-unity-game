@@ -1,0 +1,113 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21cb495ffbca0404d878640680165899, type: 3}
+  m_Name: Sand
+  m_EditorClassIdentifier: 
+  prefabList: []
+  prefabData:
+  - prefab: {fileID: 152200, guid: fd7df8eb43bb03948b87690bd2ef2b56, type: 3}
+    selected: 1
+  - prefab: {fileID: 149894, guid: aa20fb1f8fc0c534b9ece3c761be15f1, type: 3}
+    selected: 1
+  - prefab: {fileID: 177418, guid: f8ca1af5413cfec47ab975dd7f75ee74, type: 3}
+    selected: 1
+  - prefab: {fileID: 172296, guid: 34bbbcb578754d24782b09d5786905a9, type: 3}
+    selected: 1
+  - prefab: {fileID: 173680, guid: 1e0f5f02bf25ef14d8b4e1d9b148d9fd, type: 3}
+    selected: 1
+  - prefab: {fileID: 121640, guid: 2e125cab6d871274396100e655d03414, type: 3}
+    selected: 1
+  - prefab: {fileID: 172826, guid: 538005a95a30b614fabe8e43531f1981, type: 3}
+    selected: 1
+  - prefab: {fileID: 134124, guid: 156fa344cb802a144a3d5888c6943a87, type: 3}
+    selected: 1
+  - prefab: {fileID: 185644, guid: 6482045c6f766334ebb03caa90228968, type: 3}
+    selected: 1
+  - prefab: {fileID: 153966, guid: 37d922e251b1fdb45b60981f1e4b16e3, type: 3}
+    selected: 1
+  - prefab: {fileID: 173536, guid: b021ca9ebdf78b3428c32c2aab1ed578, type: 3}
+    selected: 1
+  - prefab: {fileID: 113194, guid: c14b2a441bcbe1a4f94f3ec4db969ba7, type: 3}
+    selected: 1
+  - prefab: {fileID: 116626, guid: 6d2853b9421ab6840a07a97d66fcef8c, type: 3}
+    selected: 1
+  paintType: 0
+  brushSize: 1
+  minBrushSize: 0.1
+  maxBrushSize: 20
+  paintDeltaDistance: 0.4
+  maxPaintDeltaDistance: 3
+  minPaintDeltaDistance: 0.1
+  prefabsPerStroke: 1
+  maxprefabsPerStroke: 20
+  minprefabsPerStroke: 1
+  spawnHeight: 10
+  addRigidbodyToPaintedPrefab: 1
+  physicsIterations: 100
+  checkLayer: 0
+  checkTag: 0
+  checkSlope: 0
+  ignorePaintedPrefabs: 0
+  ignoreTriggers: 1
+  chainPivotAxis: 0
+  chainDirection: 0
+  requiredTagMask: 0
+  requiredLayerMask: 0
+  minRequiredSlope: 0
+  maxRequiredSlope: 0
+  prefabOriginOffset: {x: 0, y: 0, z: 0}
+  prefabRotationOffset: {x: 0, y: 0, z: 0}
+  draggingAction: 0
+  rotationAxis: 0
+  rotationSensitivity: 10
+  parentingStyle: 0
+  parent: {fileID: 0}
+  rotateToMatchSurface: 0
+  rotateSurfaceDirection: 0
+  randomizeRotation: 0
+  minXRotation: 0
+  maxXRotation: 0
+  minYRotation: 0
+  maxYRotation: 0
+  minZRotation: 0
+  maxZRotation: 0
+  scaleType: 0
+  scaleApplicationType: 0
+  minScale: 1
+  maxScale: 1
+  minXScale: 1
+  maxXScale: 1
+  minYScale: 1
+  maxYScale: 1
+  minZScale: 1
+  maxZScale: 1
+  parentList: []
+  eraseBrushSize: 1
+  minEraseBrushSize: 0.1
+  maxEraseBrushSize: 20
+  eraseType: 0
+  checkLayerForErase: 0
+  checkTagForErase: 0
+  checkSlopeForErase: 0
+  mustBeSelectedInBrush: 0
+  requiredTagMaskForErase: 0
+  requiredLayerMaskForErase: 0
+  minRequiredSlopeForErase: 0
+  maxRequiredSlopeForErase: 0
+  eraseDetection: 0
+  paintBrushHotKey: 112
+  paintBrushHoldKey: 1
+  removeBrushHotKey: 306
+  removeBrushHoldKey: 1
+  disableBrushHotKey: 105
+  disableBrushHoldKey: 1
+  hideToolsWarnings: 0

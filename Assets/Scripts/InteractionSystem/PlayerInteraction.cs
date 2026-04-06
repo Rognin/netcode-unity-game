@@ -19,12 +19,13 @@ public class PlayerInteraction : NetworkBehaviour
     {
         if (!IsOwner) return;
 
-        if (Input.GetMouseButtonDown(0)) // TODO change to a separate object and add ability to assign controls
+        if (Input.GetKeyDown(KeyCode.E)) // TODO change to a separate input detecting object and add ability to assign controls
         {
             Ray ray = playerCamera.ScreenPointToRay(new Vector3(Screen.width / 2f, Screen.height / 2f));
             if (Physics.Raycast(ray, out RaycastHit hit, interactDistance))
             {
-                var interactable = hit.collider.GetComponent<IInteractable>();
+                // Look for IInteractable in parent objects as well
+                var interactable = hit.collider.GetComponentInParent<IInteractable>();
                 if (interactable != null)
                 {
                     // Tell the server that this player interacted

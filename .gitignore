@@ -16,6 +16,9 @@
 # Visual Studio cache directory
 .vs/
 
+# Idea IDE files
+.idea/
+
 # Gradle cache directory
 .gradle/
 
